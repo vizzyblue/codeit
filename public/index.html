@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoBalanced Pool</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">DeFi Pool Simulator</p>
+        <h1>Auto-Balanced Two-Token Pool</h1>
+        <p class="subhead">
+          Configure deposit amounts, oracle prices, and target weights to see how the pool
+          rebalances deposits so positions don’t drift out of range.
+        </p>
+      </header>
+
+      <main class="content">
+        <section class="panel">
+          <h2>Deposit Inputs</h2>
+          <form id="rebalance-form">
+            <div class="grid">
+              <label>
+                Token A Amount
+                <input type="number" step="0.0001" name="amountA" value="125" />
+              </label>
+              <label>
+                Token B Amount
+                <input type="number" step="0.0001" name="amountB" value="90" />
+              </label>
+              <label>
+                Token A Price (USD)
+                <input type="number" step="0.01" name="priceA" value="1.25" />
+              </label>
+              <label>
+                Token B Price (USD)
+                <input type="number" step="0.01" name="priceB" value="0.85" />
+              </label>
+              <label>
+                Target Weight A (%)
+                <input type="number" step="1" name="targetWeightA" value="60" />
+              </label>
+            </div>
+            <button type="submit">Rebalance Deposit</button>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h2>Rebalance Plan</h2>
+          <div class="results" id="results">
+            <div>
+              <span>Pool Value A</span>
+              <strong id="valueA">$0.00</strong>
+            </div>
+            <div>
+              <span>Pool Value B</span>
+              <strong id="valueB">$0.00</strong>
+            </div>
+            <div>
+              <span>Total Value</span>
+              <strong id="totalValue">$0.00</strong>
+            </div>
+            <div>
+              <span>Target Value A</span>
+              <strong id="targetValue">$0.00</strong>
+            </div>
+            <div class="plan" id="plan">Provide inputs to calculate the swap.</div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

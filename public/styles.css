@@ -1,0 +1,136 @@
+:root {
+  color-scheme: dark;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: #0c0f16;
+  color: #f5f7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.hero {
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: #8aa3ff;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin: 0 0 12px;
+}
+
+.subhead {
+  margin: 0;
+  max-width: 640px;
+  color: #c9d3ff;
+  line-height: 1.6;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.panel {
+  background: #141a2a;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+form .grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-bottom: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 8px;
+  color: #c2cbff;
+}
+
+input {
+  border-radius: 10px;
+  border: 1px solid #2b3555;
+  padding: 10px 12px;
+  background: #0d1222;
+  color: #f5f7ff;
+  font-size: 1rem;
+}
+
+button {
+  background: #5572ff;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(85, 114, 255, 0.4);
+}
+
+.results {
+  display: grid;
+  gap: 16px;
+}
+
+.results div {
+  background: #0d1222;
+  padding: 14px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.results span {
+  color: #9aa7da;
+  font-size: 0.9rem;
+}
+
+.results strong {
+  font-size: 1.1rem;
+}
+
+.plan {
+  grid-column: 1 / -1;
+  background: rgba(85, 114, 255, 0.15);
+  border: 1px solid rgba(85, 114, 255, 0.35);
+  color: #e5e9ff;
+  padding: 18px;
+  border-radius: 12px;
+  line-height: 1.5;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "codeit-autobalanced-pool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Auto-balanced DeFi pool demo web app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
